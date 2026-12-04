@@ -6,8 +6,12 @@ it sits next to your aws accounts, vmware iron and kubernetes clusters, looks ar
 minutes and pings you on slack / discord / telegram when something is wrong or costs more than it
 should. every call is a `describe` / `get` / `list` — it never changes anything.
 
+health checks, a daily spend digest and budgets from your cur, savings with a dollar figure on each,
+orphaned amis and snapshots, public ipv4, ai agent spend, vmware priced off your own rate card and
+kubernetes showback.
+
 ```sh
-pip install clont
+pip install clont                   # aws only, add [vsphere,k8s] for own iron
 clont run --summary report.txt
 ```
 
